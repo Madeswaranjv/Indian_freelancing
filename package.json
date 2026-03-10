@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@prisma/client": "^7.0.1",
+    "bcrypt": "^6.0.0",
+    "next-auth": "^4.24.13",
+    "prisma": "^7.0.1"
+  }
+}
