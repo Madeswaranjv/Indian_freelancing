@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "sequence": 1,
+      "version": 1,
+      "branch_id": "00000000-0000-0000-0000-000000000000",
+      "type": "snapshot_bound",
+      "subject": "graph_snapshot",
+      "success": true,
+      "rolled_back": false,
+      "risk_score": 0.0,
+      "confidence_score": 1.0,
+      "timestamp_ms": 1001,
+      "message": "working_memory_bound"
+    }
+  ]
+}
